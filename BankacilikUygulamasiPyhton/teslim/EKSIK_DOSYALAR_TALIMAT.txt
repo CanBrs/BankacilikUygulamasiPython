@@ -1,0 +1,46 @@
+TESLİM PAKETİ — KALAN EKSİK DOSYALAR
+=====================================
+
+Hazır olanlar:
+  ✅ kod/                  (main.py, db.py, banka.db, requirements.txt)
+  ✅ README.md             (içindeki [Doldurulacak] kısımları tamamla!)
+  ✅ sinif_diyagrami.pdf   (UML sınıf diyagramı)
+  ✅ veritabani.sql        (CREATE TABLE + INSERT + sorgular)
+
+Senin eklemen gerekenler (3 dosya):
+------------------------------------
+
+1) ekran_goruntuleri.pdf
+   - Uygulamayı çalıştır:  python main.py
+   - Her ekranın görüntüsünü al (macOS: Cmd+Shift+4):
+       * Giriş formu, Kayıt Ol formu, Hesap Kurtarma formu
+       * İşlem sayfası (işlem geçmişi, para yatır/çek/gönder)
+       * Profil sayfası (şifre değiştir, isim değiştir, hesabı kapat)
+       * Hata/başarı mesaj pencereleri (dialog kutuları)
+   - Görüntüleri "goruntuler" adlı bir klasöre koy (png/jpg).
+   - Sonra şu komutu çalıştır, PDF'i otomatik oluşturur:
+       .venv/bin/python goruntuleri_pdf_yap.py
+   - Her görüntünün altına tek cümlelik açıklama yazman gerekiyorsa
+     script klasöründeki aciklamalar.txt'e yazar (script sorar) veya
+     PDF'i oluşturduktan sonra Önizleme ile altına ekleyebilirsin.
+
+2) sunum.pdf veya .pptx
+   - Derste yapılacak sunum; sunum kuralları hocanız tarafından
+     ayrıca paylaşılacak. Keynote/PowerPoint/Google Slides ile hazırla,
+     PDF olarak dışa aktar ve bu klasöre "sunum.pdf" adıyla koy.
+
+3) commit_gecmisi.pdf
+   - GitHub depo sayfasında Commits sekmesini aç (tüm sayfalar),
+     Cmd+P → Yazıcı olarak "PDF olarak kaydet" → dosya adı: commit_gecmisi.pdf
+   - Aynı şekilde Insights → Contributors sayfasını da PDF al ve
+     aynı PDF'e ekle (Önizleme ile sayfaları sürükleyerek birleştirebilirsin).
+   - Teslim GÜNÜ alınmış olması gerekiyor (geçmişi sabitliyor).
+
+Son adım:
+   - README.md'deki [Doldurulacak] alanlarını doldur
+     (grup üyeleri, görev dağılımı, GitHub bağlantısı, Yapay Zekâ Beyanı).
+   - Bu talimat dosyasını SİL.
+   - Zip oluştur (teslim klasörünün İÇİNDEKİLERİ zip'e girmeli,
+     klasörün kendisi değil — "teslim" adlı bir zip içindeki yapı
+     tablodaki 7 madde olmalı):
+       cd teslim && zip -r ../teslim.zip . -x ".DS_Store"
